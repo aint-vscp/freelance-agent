@@ -1,0 +1,41 @@
+# Freelance Auto-Agent Requirements
+# GUI Framework
+customtkinter
+pillow
+
+# AI/LLM
+ollama
+openai  # Fallback API support
+
+# Document Processing
+python-docx
+reportlab
+docx2pdf
+pypdf
+
+# Email Handling
+imap-tools
+
+# Scheduling & Background Tasks
+apscheduler
+
+# Windows Notifications
+plyer
+
+# Data & Configuration
+pydantic
+pydantic-settings
+cryptography  # For secure credential storage
+keyring  # Secure credential storage
+
+# Database
+sqlalchemy
+aiosqlite
+
+# Utilities
+psutil  # System info for RAM detection
+httpx  # Async HTTP client
+python-dateutil
+
+# Packaging
+pyinstaller
